@@ -1279,13 +1279,6 @@ https://api.internetdata.io/121.8.215.106
   "is_tor": false,
   "is_relay": false,
   "is_anycast": false,
-  "is_carrier": true,
-  "is_satellite": false,
-  "is_ssh": false,
-  "is_smtp": false,
-  "is_web": false,
-  "is_dns_resolver": false,
-  "is_bittorrent": false,
   "location": {
     "continent": "AS",
     "continent_name": "Asia",
@@ -1305,7 +1298,9 @@ https://api.internetdata.io/121.8.215.106
     "name": "CHINANET-BACKBONE",
     "domain": "chinatelecom.com.cn",
     "type": "isp",
-    "prefix": "121.8.0.0/13"
+    "prefix": "121.8.0.0/13",
+    "country": "CN",
+    "rpki_status": "valid"
   },
   "company": {
     "name": "CHINANET Guangdong province network",
