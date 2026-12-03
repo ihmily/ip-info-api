@@ -310,7 +310,7 @@ https://api.vore.top/api/IPdata?ip=121.8.215.106
 
 请求类型：GET
 
-请求参数(可选)：路径参数(ip)
+请求参数(可选)：查询参数(ip)
 
 CORS跨域支持：是
 
@@ -375,14 +375,14 @@ https://api.ip2location.io/?ip=121.8.215.106
   "country_name": "China",
   "region_name": "Guangdong",
   "city_name": "Guangzhou",
-  "latitude": 23.127361,
+  "latitude": 23.12736,
   "longitude": 113.26457,
-  "zip_code": "510140",
+  "zip_code": "510030",
   "time_zone": "+08:00",
   "asn": "4134",
-  "as": "Asia Pacific Network Information Centre",
+  "as": "China Telecom",
   "is_proxy": true,
-  "message": "Limit to 500 queries per day. Sign up for a Free plan at https://www.ip2location.io to get 30K queries per month."
+  "message": "Limit to 1,000 queries per day. Sign up for a Free plan at https://www.ip2location.io to get 50K queries per month."
 }
 ```
 
